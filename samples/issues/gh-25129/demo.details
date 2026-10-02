@@ -1,0 +1,7 @@
+---
+name: 'Repeated missing connector lookup'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

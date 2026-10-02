@@ -1,0 +1,3 @@
+name: 'Boost initialization failure retry chain'
+js_wrap: b
+requiresManualTesting: true

@@ -1,0 +1,3 @@
+name: 'Dashboards pending table callback after component destroy'
+js_wrap: b
+requiresManualTesting: true

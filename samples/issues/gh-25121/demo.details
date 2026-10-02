@@ -1,0 +1,7 @@
+---
+name: 'Inverting twice mutates the input table'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

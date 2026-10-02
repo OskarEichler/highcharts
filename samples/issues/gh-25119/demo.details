@@ -1,0 +1,7 @@
+---
+name: 'Chain modifier event pairing'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

@@ -1,0 +1,7 @@
+---
+name: 'Typed-array row deletion bounds'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

@@ -1,0 +1,7 @@
+---
+name: 'Range modifier benchmark failure'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

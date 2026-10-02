@@ -1,0 +1,7 @@
+---
+name: 'Escaped double quotes in CSV cells'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

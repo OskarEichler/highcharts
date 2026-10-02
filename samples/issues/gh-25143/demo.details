@@ -1,0 +1,7 @@
+---
+name: 'Relative R1C1 formula references'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

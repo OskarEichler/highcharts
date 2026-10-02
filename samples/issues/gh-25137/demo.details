@@ -1,0 +1,7 @@
+---
+name: 'Median of unsorted values'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

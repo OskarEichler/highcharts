@@ -1,0 +1,7 @@
+---
+name: 'Quoted multiline CSV field'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

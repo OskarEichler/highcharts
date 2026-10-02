@@ -1,0 +1,3 @@
+name: 'HTML table multi-level header comparison'
+js_wrap: b
+requiresManualTesting: true

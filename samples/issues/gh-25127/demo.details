@@ -1,0 +1,7 @@
+---
+name: 'Explicit zero Range end'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

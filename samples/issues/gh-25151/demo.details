@@ -1,0 +1,7 @@
+---
+name: 'Full replacement depends on property order'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

@@ -1,0 +1,3 @@
+name: 'Sonification pending update timer'
+js_wrap: b
+requiresManualTesting: true

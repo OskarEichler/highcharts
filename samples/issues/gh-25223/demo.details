@@ -1,0 +1,3 @@
+name: 'Series accessibility value affix override'
+js_wrap: b
+requiresManualTesting: true

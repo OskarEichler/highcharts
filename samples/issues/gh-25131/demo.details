@@ -1,0 +1,7 @@
+---
+name: "Updating a loaded connector's options"
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

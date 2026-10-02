@@ -1,0 +1,3 @@
+name: 'Google Sheets endRow URL generation'
+js_wrap: b
+requiresManualTesting: true

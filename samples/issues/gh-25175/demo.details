@@ -1,0 +1,7 @@
+---
+name: 'Distinct nested cursor column lists'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

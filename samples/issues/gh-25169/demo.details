@@ -1,0 +1,7 @@
+---
+name: 'Google Sheets callback result mutation'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

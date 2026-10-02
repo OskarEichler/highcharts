@@ -1,0 +1,3 @@
+name: 'Synth zero volume pitch tracking'
+js_wrap: b
+requiresManualTesting: true

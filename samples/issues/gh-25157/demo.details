@@ -1,0 +1,7 @@
+---
+name: 'JSON column input mutation'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

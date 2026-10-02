@@ -1,0 +1,3 @@
+name: 'Synth zero filter pitch tracking'
+js_wrap: b
+requiresManualTesting: true

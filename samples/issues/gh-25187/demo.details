@@ -1,0 +1,7 @@
+---
+name: 'Missing nested JSON column path'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

@@ -1,0 +1,3 @@
+name: 'Accessibility zero valueDecimals override'
+js_wrap: b
+requiresManualTesting: true

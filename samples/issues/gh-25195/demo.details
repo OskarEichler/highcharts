@@ -1,0 +1,7 @@
+---
+name: 'CSV header quoting and startRow'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

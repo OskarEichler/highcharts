@@ -1,0 +1,7 @@
+---
+name: 'No-condition filter event pairing'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...

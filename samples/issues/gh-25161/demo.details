@@ -1,0 +1,7 @@
+---
+name: 'Per-call CSV item delimiter'
+authors:
+  - Oskar Eichler
+js_wrap: b
+requiresManualTesting: true
+...
